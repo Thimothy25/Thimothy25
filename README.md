@@ -31,6 +31,10 @@
 <br/>
 <img src="./assets/divider.svg" width="100%" alt="Neon Divider" />
 <br/>
+<!-- Pixel-Art Coding Room Animation -->
+<div align="center">
+  <img src="./assets/pixel-room.svg" width="100%" alt="Pixel Art Coding Room" />
+</div>
 
 <!-- 5. FULL-WIDTH UNIFIED ABOUT ME + LIVE HUD PANEL -->
 <div align="center">

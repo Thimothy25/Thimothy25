@@ -1,0 +1,219 @@
+<svg fill="none" viewBox="0 0 1200 300" width="1200" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#040610" />
+      <stop offset="50%" stop-color="#0f1535" />
+      <stop offset="100%" stop-color="#070a1c" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" />
+      <stop offset="35%" stop-color="#60A5FA" />
+      <stop offset="68%" stop-color="#A855F7" />
+      <stop offset="100%" stop-color="#00F5FF" />
+    </linearGradient>
+    <linearGradient id="laser" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5FF" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0" />
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="strongGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="8" result="blur1" />
+      <feGaussianBlur stdDeviation="2.5" result="blur2" />
+      <feMerge>
+        <feMergeNode in="blur1" />
+        <feMergeNode in="blur2" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <clipPath id="card">
+      <rect width="1200" height="300" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .bigName {
+      font-family: 'Segoe UI', 'Arial Black', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 84px;
+      font-weight: 900;
+      letter-spacing: 5px;
+    }
+    .nameFill {
+      fill: url(#nameGrad);
+      animation: pulseGlow 2.4s ease-in-out infinite alternate;
+    }
+    .nameTrace {
+      fill: none;
+      stroke: #FFFFFF;
+      stroke-width: 2.2;
+      stroke-dasharray: 70 260;
+      animation: traceLight 3.2s linear infinite;
+    }
+    .glitchCyan {
+      fill: #00F5FF;
+      opacity: 0;
+      animation: glitchA 4.5s infinite;
+    }
+    .glitchPink {
+      fill: #EC4899;
+      opacity: 0;
+      animation: glitchB 4.5s infinite;
+    }
+    .sub {
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 17px;
+      font-weight: 700;
+      fill: #CBD5E1;
+      letter-spacing: 3px;
+    }
+    .pillText {
+      font-family: 'Consolas', 'Courier New', monospace;
+      font-size: 13px;
+      font-weight: bold;
+      fill: #00F5FF;
+      letter-spacing: 1.8px;
+    }
+    .circuit1 {
+      stroke-dasharray: 22 150;
+      animation: flow 3s linear infinite;
+    }
+    .circuit2 {
+      stroke-dasharray: 26 180;
+      animation: flowRev 4s linear infinite;
+    }
+    .scan { animation: scanMove 4.2s ease-in-out infinite; }
+    .blink { animation: blinker 1s step-end infinite; }
+    .orb1 { animation: floatUp 3.6s ease-in-out infinite; }
+    .orb2 { animation: floatUp 5s ease-in-out infinite 1s; }
+    .orb3 { animation: floatUp 4.2s ease-in-out infinite 0.5s; }
+    .waveA { animation: waveMove 7s linear infinite; }
+    .waveB { animation: waveMove 11s linear infinite reverse; }
+
+    @keyframes traceLight {
+      0% { stroke-dashoffset: 330; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes pulseGlow {
+      0% { opacity: 0.88; }
+      100% { opacity: 1; }
+    }
+    @keyframes glitchA {
+      0%, 88%, 100% { opacity: 0; transform: translate(0, 0); }
+      90% { opacity: 0.65; transform: translate(-4px, -2px); }
+      92% { opacity: 0; transform: translate(0, 0); }
+      94% { opacity: 0.5; transform: translate(3px, 1px); }
+      96% { opacity: 0; transform: translate(0, 0); }
+    }
+    @keyframes glitchB {
+      0%, 88%, 100% { opacity: 0; transform: translate(0, 0); }
+      90% { opacity: 0.65; transform: translate(4px, 2px); }
+      92% { opacity: 0; transform: translate(0, 0); }
+      94% { opacity: 0.5; transform: translate(-3px, -1px); }
+      96% { opacity: 0; transform: translate(0, 0); }
+    }
+    @keyframes flow {
+      0% { stroke-dashoffset: 340; }
+      100% { stroke-dashoffset: 0; }
+    }
+    @keyframes flowRev {
+      0% { stroke-dashoffset: 0; }
+      100% { stroke-dashoffset: 400; }
+    }
+    @keyframes scanMove {
+      0%, 100% { transform: translateY(18px); opacity: 0.15; }
+      50% { transform: translateY(270px); opacity: 0.7; }
+    }
+    @keyframes blinker {
+      50% { opacity: 0; }
+    }
+    @keyframes floatUp {
+      0%, 100% { transform: translateY(0); opacity: 0.25; }
+      50% { transform: translateY(-18px); opacity: 1; }
+    }
+    @keyframes waveMove {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-1200px); }
+    }
+  </style>
+
+  <g clip-path="url(#card)">
+    <rect width="1200" height="300" fill="url(#bg)" />
+
+    
+    <g stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1">
+      <line x1="0" y1="60" x2="1200" y2="60" />
+      <line x1="0" y1="120" x2="1200" y2="120" />
+      <line x1="0" y1="180" x2="1200" y2="180" />
+      <line x1="0" y1="240" x2="1200" y2="240" />
+      <line x1="120" y1="0" x2="120" y2="300" />
+      <line x1="240" y1="0" x2="240" y2="300" />
+      <line x1="360" y1="0" x2="360" y2="300" />
+      <line x1="480" y1="0" x2="480" y2="300" />
+      <line x1="600" y1="0" x2="600" y2="300" />
+      <line x1="720" y1="0" x2="720" y2="300" />
+      <line x1="840" y1="0" x2="840" y2="300" />
+      <line x1="960" y1="0" x2="960" y2="300" />
+      <line x1="1080" y1="0" x2="1080" y2="300" />
+    </g>
+
+    
+    <path d="M0,75 L65,75 L95,105 L130,105" stroke="#1E293B" stroke-width="2" />
+    <path class="circuit1" d="M0,75 L65,75 L95,105 L130,105" stroke="#00F5FF" stroke-width="2.5" filter="url(#glow)" />
+    <circle cx="130" cy="105" r="4" fill="#00F5FF" filter="url(#glow)" />
+
+    <path d="M0,215 L75,215 L105,185 L140,185" stroke="#1E293B" stroke-width="2" />
+    <path class="circuit2" d="M0,215 L75,215 L105,185 L140,185" stroke="#EC4899" stroke-width="2.5" filter="url(#glow)" />
+    <circle cx="140" cy="185" r="4" fill="#EC4899" filter="url(#glow)" />
+
+    
+    <path d="M1200,75 L1135,75 L1105,105 L1070,105" stroke="#1E293B" stroke-width="2" />
+    <path class="circuit1" d="M1200,75 L1135,75 L1105,105 L1070,105" stroke="#00F5FF" stroke-width="2.5" filter="url(#glow)" />
+    <circle cx="1070" cy="105" r="4" fill="#00F5FF" filter="url(#glow)" />
+
+    <path d="M1200,215 L1125,215 L1095,185 L1060,185" stroke="#1E293B" stroke-width="2" />
+    <path class="circuit2" d="M1200,215 L1125,215 L1095,185 L1060,185" stroke="#EC4899" stroke-width="2.5" filter="url(#glow)" />
+    <circle cx="1060" cy="185" r="4" fill="#EC4899" filter="url(#glow)" />
+
+    
+    <circle class="orb1" cx="170" cy="58" r="3" fill="#00F5FF" />
+    <circle class="orb2" cx="310" cy="42" r="2.5" fill="#A855F7" />
+    <circle class="orb3" cx="890" cy="45" r="3" fill="#38BDF8" />
+    <circle class="orb1" cx="1040" cy="60" r="2.5" fill="#EC4899" />
+    <circle class="orb2" cx="230" cy="235" r="2.5" fill="#00F5FF" />
+    <circle class="orb3" cx="960" cy="230" r="3" fill="#A855F7" />
+
+    
+    <g class="waveB">
+      <path d="M0,250 C200,215 400,215 600,250 C800,285 1000,285 1200,250 C1400,215 1600,215 1800,250 C2000,285 2200,285 2400,250 L2400,300 L0,300 Z" fill="#7C3AED" fill-opacity="0.25" />
+    </g>
+    <g class="waveA">
+      <path d="M0,260 C200,230 400,230 600,260 C800,290 1000,290 1200,260 C1400,230 1600,230 1800,260 C2000,290 2200,290 2400,260 L2400,300 L0,300 Z" fill="#00F5FF" fill-opacity="0.22" />
+    </g>
+
+    
+    <rect class="scan" x="0" y="0" width="1200" height="2.5" fill="url(#laser)" />
+
+    
+    <rect x="420" y="28" width="360" height="30" rx="15" fill="#0B1120" stroke="#00F5FF" stroke-opacity="0.55" stroke-width="1.3" />
+    <circle class="blink" cx="442" cy="43" r="4.5" fill="#22C55E" filter="url(#glow)" />
+    <text x="608" y="48" text-anchor="middle" class="pillText">SYSTEM ONLINE // UNIVERSITAS KLABAT</text>
+
+    
+    <text x="600" y="168" text-anchor="middle" class="bigName glitchCyan">THIMOTHY REYMAR</text>
+    <text x="600" y="168" text-anchor="middle" class="bigName glitchPink">THIMOTHY REYMAR</text>
+    <text x="600" y="168" text-anchor="middle" class="bigName nameFill" filter="url(#strongGlow)">THIMOTHY REYMAR</text>
+    <text x="600" y="168" text-anchor="middle" class="bigName nameTrace" filter="url(#glow)">THIMOTHY REYMAR</text>
+
+    
+    <text x="600" y="216" text-anchor="middle" class="sub">FULL STACK DEVELOPER  •  IOT &amp; ROBOTICS  •  MOBILE APPS</text>
+
+    
+    <rect x="1.5" y="1.5" width="1197" height="297" rx="17" stroke="url(#nameGrad)" stroke-opacity="0.5" stroke-width="2" />
+  </g>
+</svg>

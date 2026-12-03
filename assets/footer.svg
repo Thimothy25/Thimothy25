@@ -1,0 +1,46 @@
+<svg fill="none" viewBox="0 0 1200 120" width="1200" height="120" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="fw1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#00F5FF" stop-opacity="0.7" />
+    </linearGradient>
+    <linearGradient id="fw2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#EC4899" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0.35" />
+    </linearGradient>
+    <clipPath id="fc">
+      <rect width="1200" height="120" rx="16" ry="16" />
+    </clipPath>
+  </defs>
+  <style>
+    .m1 { animation: slideF 7s linear infinite; }
+    .m2 { animation: slideF 11s linear infinite reverse; }
+    .tw1 { animation: tw 2s ease-in-out infinite; }
+    .tw2 { animation: tw 3s ease-in-out infinite 0.7s; }
+    .ft { font-family: 'Consolas', monospace; font-size: 16px; font-weight: bold; fill: #FFFFFF; letter-spacing: 2px; }
+    @keyframes slideF {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-1200px); }
+    }
+    @keyframes tw {
+      0%, 100% { opacity: 0.2; }
+      50% { opacity: 1; }
+    }
+  </style>
+  <g clip-path="url(#fc)">
+    <rect width="1200" height="120" fill="#060814" />
+    <circle class="tw1" cx="120" cy="24" r="2" fill="#00F5FF" />
+    <circle class="tw2" cx="350" cy="18" r="2.5" fill="#A855F7" />
+    <circle class="tw1" cx="850" cy="22" r="2" fill="#FFFFFF" />
+    <circle class="tw2" cx="1060" cy="28" r="2.5" fill="#00F5FF" />
+    <g class="m2">
+      <path d="M0,45 C200,10 400,10 600,45 C800,80 1000,80 1200,45 C1400,10 1600,10 1800,45 C2000,80 2200,80 2400,45 L2400,120 L0,120 Z" fill="url(#fw2)" />
+    </g>
+    <g class="m1">
+      <path d="M0,60 C200,28 400,28 600,60 C800,92 1000,92 1200,60 C1400,28 1600,28 1800,60 C2000,92 2200,92 2400,60 L2400,120 L0,120 Z" fill="url(#fw1)" />
+    </g>
+    <text x="600" y="96" text-anchor="middle" class="ft">✨ THANKS FOR VISITING • LET'S BUILD SOMETHING AMAZING ✨</text>
+  </g>
+</svg>

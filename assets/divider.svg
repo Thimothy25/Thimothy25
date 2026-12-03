@@ -1,0 +1,33 @@
+<svg fill="none" viewBox="0 0 1200 20" width="1200" height="20" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" stop-opacity="0" />
+      <stop offset="50%" stop-color="#00F5FF" stop-opacity="1" />
+      <stop offset="75%" stop-color="#A855F7" stop-opacity="1" />
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0" />
+    </linearGradient>
+    <filter id="dglow">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <style>
+    .runner { animation: shoot 3s linear infinite; }
+    .runner2 { animation: shootRev 3.8s linear infinite; }
+    @keyframes shoot {
+      0% { transform: translateX(-300px); }
+      100% { transform: translateX(1250px); }
+    }
+    @keyframes shootRev {
+      0% { transform: translateX(1250px); }
+      100% { transform: translateX(-300px); }
+    }
+  </style>
+  <rect x="0" y="9" width="1200" height="2" rx="1" fill="#1E293B" />
+  <rect class="runner" x="0" y="8" width="280" height="4" rx="2" fill="url(#beam)" filter="url(#dglow)" />
+  <rect class="runner2" x="0" y="8.5" width="200" height="3" rx="1.5" fill="url(#beam)" filter="url(#dglow)" />
+  <polygon points="600,2 608,10 600,18 592,10" fill="#00F5FF" filter="url(#dglow)" />
+</svg>

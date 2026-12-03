@@ -1,93 +1,57 @@
-<!-- 1. Animated Giant Name Cyber-Neon Header -->
+<!-- 1. GIANT CYBER-NEON HEADER -->
 <div align="center">
   <img src="./assets/header.svg" width="100%" alt="Thimothy Reymar Cyber Header" />
 </div>
 
 <br/>
 
-<!-- 2. Animated Typing Text -->
+<!-- 2. TERMINAL TYPING ANIMATION (NO OS EMOJIS, FULL CYBER STYLE) -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&duration=2800&pause=900&color=00F5FF&center=true&vCenter=true&width=680&lines=%3E+Hi%2C+I'm+Thimothy+Reymar!+%F0%9F%91%8B;%3E+Computer+Science+Student+%40+Universitas+Klabat;%3E+IoT+%26+Robotics+Builder+%F0%9F%A4%96;%3E+Full+Stack+%26+React+Native+Developer+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=22&duration=2600&pause=900&color=00F5FF&center=true&vCenter=true&width=720&lines=%3E+INIT+%2F%2F+THIMOTHY+REYMAR;%3E+ROLE+%2F%2F+CS+STUDENT+%40+UNIVERSITAS+KLABAT;%3E+FOCUS+%2F%2F+IOT+%26+ROBOTICS+DEVELOPER;%3E+STACK+%2F%2F+FULL+STACK+%26+REACT+NATIVE+APPS" alt="Cyber Typing SVG" />
 </div>
 
-<!-- 3. Live Status Badges -->
+<!-- 3. UNIFIED CYBER-NEON STATUS BADGES -->
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=Thimothy25&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
   <img src="https://img.shields.io/github/followers/Thimothy25?label=FOLLOWERS&style=for-the-badge&color=00F5FF&labelColor=0B0F1E" alt="GitHub Followers" />
-  <img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20COLLABORATE-22C55E?style=for-the-badge&labelColor=0B0F1E" alt="Open to Collaborate" />
+  <img src="https://img.shields.io/badge/STATUS-OPEN_TO_COLLAB-A855F7?style=for-the-badge&labelColor=0B0F1E" alt="Open to Collaborate" />
 </div>
-
-<br/>
-
-<!-- Animated Neon Divider -->
-<img src="./assets/divider.svg" width="100%" alt="Neon Divider" />
-
-<br/>
-
-<!-- 4. About Me + Animated Cyber HUD Card -->
-<table width="100%">
-  <tr>
-    <td valign="top" width="50%">
-
-### 👨‍🎓 About Me
-
-Hi, I'm **Thimothy Reymar**! A Computer Science student at **Universitas Klabat**, passionate about application development, IoT, and robotics. I love exploring new technologies, building creative solutions, and collaborating on impactful projects.
-
-- 🎓 Studying **Computer Science** at Universitas Klabat
-- 🌱 Learning **Full Stack Development** & **IoT/Robotics**
-- 🔭 Actively working on **software & hardware** projects
-- 💡 Skills: **Programming, sensor & actuator integration, automation**
-- 🚀 Mission: **Connecting the digital and physical worlds through technology**
-
-### 🤓 Currently Learning
-
-- 📱 Mobile app development with **React Native**
-- ⚙️ Backend with **Node.js, Express, Firebase & TypeScript**
-- 🤖 IoT & Robotics with **Arduino IDE & Fritzing**
-
-    </td>
-    <td valign="middle" align="center" width="50%">
-      <img src="./assets/hud-profile.svg" width="100%" alt="Animated Developer HUD" />
-    </td>
-  </tr>
-</table>
-
-<!--
-  OPSIONAL GIF TAMBAHAN:
-  Jika sudah upload file GIF (misal coding.gif) ke folder assets/,
-  hapus tanda komentar di bawah ini agar animasi GIF muncul:
--->
-<!--
-<div align="center">
-  <img src="./assets/coding.gif" width="420" alt="Coding Animation" />
-</div>
--->
 
 <br/>
 <img src="./assets/divider.svg" width="100%" alt="Neon Divider" />
 <br/>
 
-<!-- 5. Social Links -->
+<!-- 4. FULL-WIDTH UNIFIED ABOUT ME + LIVE HUD PANEL -->
 <div align="center">
-  <h2>🔗 Let's Connect!</h2>
+  <img src="./assets/about-panel.svg" width="100%" alt="About Me & Developer HUD" />
+</div>
+
+<br/>
+<img src="./assets/divider.svg" width="100%" alt="Neon Divider" />
+<br/>
+
+<!-- 5. SECTION 01: LET'S CONNECT (ALL CYBER-NEON BUTTONS) -->
+<div align="center">
+  <img src="./assets/section-connect.svg" width="100%" alt="01 // Let's Connect" />
+  <br/><br/>
   <p>
     <a href="mailto:thimothypongantung27@gmail.com">
-      <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+      <img src="https://img.shields.io/badge/-EMAIL-161C36?style=for-the-badge&logo=gmail&logoColor=00F5FF&labelColor=0B0F1E" alt="Email" />
     </a>
     <a href="https://www.linkedin.com/in/thimothy-pongantung-497494288/">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+      <img src="https://img.shields.io/badge/-LINKEDIN-161C36?style=for-the-badge&logo=linkedin&logoColor=00F5FF&labelColor=0B0F1E" alt="LinkedIn" />
     </a>
     <a href="https://www.instagram.com/moty_reymr/?hl=af">
-      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+      <img src="https://img.shields.io/badge/-INSTAGRAM-161C36?style=for-the-badge&logo=instagram&logoColor=A855F7&labelColor=0B0F1E" alt="Instagram" />
     </a>
     <a href="https://discord.com/users/Motzy">
-      <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord">
+      <img src="https://img.shields.io/badge/-DISCORD-161C36?style=for-the-badge&logo=discord&logoColor=A855F7&labelColor=0B0F1E" alt="Discord" />
     </a>
     <a href="https://www.facebook.com/ThimothyReymarPongantung/">
-      <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook">
+      <img src="https://img.shields.io/badge/-FACEBOOK-161C36?style=for-the-badge&logo=facebook&logoColor=38BDF8&labelColor=0B0F1E" alt="Facebook" />
     </a>
     <a href="https://x.com/@ThimothyPongan1">
-      <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X">
+      <img src="https://img.shields.io/badge/-X_TWITTER-161C36?style=for-the-badge&logo=x&logoColor=38BDF8&labelColor=0B0F1E" alt="X" />
     </a>
   </p>
 </div>
@@ -96,73 +60,67 @@ Hi, I'm **Thimothy Reymar**! A Computer Science student at **Universitas Klabat*
 <img src="./assets/divider.svg" width="100%" alt="Neon Divider" />
 <br/>
 
-<!-- 6. Tech Stack & Tools -->
+<!-- 6. SECTION 02: TECH STACK & TOOLS (NO TABLE BORDERS, UNIFORM CYBER PALETTE) -->
 <div align="center">
-  <h2>🛠️ Tech Stack & Tools</h2>
-</div>
+  <img src="./assets/section-stack.svg" width="100%" alt="02 // Tech Stack & Tools" />
+  <br/><br/>
 
-<table width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <b>💻 Programming & Frameworks</b>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-      <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-      <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-      <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-      <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-    </td>
-    <td align="center" width="50%">
-      <b>🤖 IoT & Robotics</b>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white" alt="Arduino IDE" />
-      <img src="https://img.shields.io/badge/Fritzing-CC342D?style=for-the-badge&logo=fritzing&logoColor=white" alt="Fritzing" />
-      <br/><br/>
-      <b>🎮 Game, 3D & Dev Tools</b>
-      <br/><br/>
-      <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
-      <img src="https://img.shields.io/badge/Blender-F5792A?style=for-the-badge&logo=blender&logoColor=white" alt="Blender" />
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white" alt="VS Code" />
-    </td>
-  </tr>
-</table>
+  <!-- Sub-label: Programming & Frameworks -->
+  <p>
+    <img src="https://img.shields.io/badge/%2F%2F_CORE-PROGRAMMING_%26_FRAMEWORKS-00F5FF?style=flat-square&labelColor=0B0F1E" alt="Programming & Frameworks" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/-PYTHON-161C36?style=for-the-badge&logo=python&logoColor=00F5FF&labelColor=0B0F1E" alt="Python" />
+    <img src="https://img.shields.io/badge/-C%2B%2B-161C36?style=for-the-badge&logo=c%2B%2B&logoColor=00F5FF&labelColor=0B0F1E" alt="C++" />
+    <img src="https://img.shields.io/badge/-JAVASCRIPT-161C36?style=for-the-badge&logo=javascript&logoColor=00F5FF&labelColor=0B0F1E" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/-TYPESCRIPT-161C36?style=for-the-badge&logo=typescript&logoColor=00F5FF&labelColor=0B0F1E" alt="TypeScript" />
+    <img src="https://img.shields.io/badge/-HTML5-161C36?style=for-the-badge&logo=html5&logoColor=00F5FF&labelColor=0B0F1E" alt="HTML5" />
+    <img src="https://img.shields.io/badge/-CSS3-161C36?style=for-the-badge&logo=css3&logoColor=00F5FF&labelColor=0B0F1E" alt="CSS3" />
+    <br/>
+    <img src="https://img.shields.io/badge/-REACT-161C36?style=for-the-badge&logo=react&logoColor=38BDF8&labelColor=0B0F1E" alt="React" />
+    <img src="https://img.shields.io/badge/-REACT_NATIVE-161C36?style=for-the-badge&logo=react&logoColor=38BDF8&labelColor=0B0F1E" alt="React Native" />
+    <img src="https://img.shields.io/badge/-NODE.JS-161C36?style=for-the-badge&logo=nodedotjs&logoColor=38BDF8&labelColor=0B0F1E" alt="Node.js" />
+    <img src="https://img.shields.io/badge/-EXPRESS.JS-161C36?style=for-the-badge&logo=express&logoColor=38BDF8&labelColor=0B0F1E" alt="Express.js" />
+    <img src="https://img.shields.io/badge/-FIREBASE-161C36?style=for-the-badge&logo=firebase&logoColor=38BDF8&labelColor=0B0F1E" alt="Firebase" />
+    <img src="https://img.shields.io/badge/-MONGODB-161C36?style=for-the-badge&logo=mongodb&logoColor=38BDF8&labelColor=0B0F1E" alt="MongoDB" />
+  </p>
+
+  <br/>
+
+  <!-- Sub-label: IoT, Robotics, 3D & Tools -->
+  <p>
+    <img src="https://img.shields.io/badge/%2F%2F_HARDWARE_%26_SYSTEMS-IOT%2C_ROBOTICS%2C_3D_%26_TOOLS-A855F7?style=flat-square&labelColor=0B0F1E" alt="IoT, Robotics, 3D & Tools" />
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/-ARDUINO_IDE-161C36?style=for-the-badge&logo=arduino&logoColor=A855F7&labelColor=0B0F1E" alt="Arduino IDE" />
+    <img src="https://img.shields.io/badge/-FRITZING-161C36?style=for-the-badge&logo=fritzing&logoColor=A855F7&labelColor=0B0F1E" alt="Fritzing" />
+    <img src="https://img.shields.io/badge/-UNITY-161C36?style=for-the-badge&logo=unity&logoColor=A855F7&labelColor=0B0F1E" alt="Unity" />
+    <img src="https://img.shields.io/badge/-BLENDER-161C36?style=for-the-badge&logo=blender&logoColor=A855F7&labelColor=0B0F1E" alt="Blender" />
+    <img src="https://img.shields.io/badge/-GIT-161C36?style=for-the-badge&logo=git&logoColor=A855F7&labelColor=0B0F1E" alt="Git" />
+    <img src="https://img.shields.io/badge/-VS_CODE-161C36?style=for-the-badge&logo=visual%20studio%20code&logoColor=A855F7&labelColor=0B0F1E" alt="VS Code" />
+  </p>
+</div>
 
 <br/>
 <img src="./assets/divider.svg" width="100%" alt="Neon Divider" />
 <br/>
 
-<!-- 7. Featured Project -->
+<!-- 7. SECTION 03: FEATURED PROJECT -->
 <div align="center">
-  <h2>📂 Featured Project</h2>
+  <img src="./assets/section-project.svg" width="100%" alt="03 // Featured Project" />
+  <br/><br/>
   <a href="https://github.com/Thimothy25/Portofolio">
-    <img src="https://raw.githubusercontent.com/Thimothy25/Portofolio/main/src/assets/img/web.jpg" alt="MotyPorto Preview" width="650" />
+    <img src="https://raw.githubusercontent.com/Thimothy25/Portofolio/main/src/assets/img/web.jpg" alt="MotyPorto Preview" width="76%" />
   </a>
   <br/><br/>
-  <h3>🚀 MotyPorto — Personal Portfolio Website</h3>
-  <p>
-    <i>
-      My personal portfolio showcasing my journey, projects, and skills as a Computer Science student at Universitas Klabat.
-    </i>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
-    <img src="https://img.shields.io/badge/React_Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="React-Bootstrap" />
-    <img src="https://img.shields.io/badge/Animate.css-5865F2?style=flat-square&logo=css3&logoColor=white" alt="Animate.css" />
-  </p>
+  <img src="./assets/project-motyporto.svg" width="76%" alt="MotyPorto Cyber Card" />
+  <br/><br/>
   <p>
     <a href="https://portofolio-khaki-theta.vercel.app/">
-      <img src="https://img.shields.io/badge/🌐_Live_Preview-00F5FF?style=for-the-badge&logoColor=black" alt="Live Preview" />
+      <img src="https://img.shields.io/badge/LIVE_PREVIEW-LAUNCH-00F5FF?style=for-the-badge&logo=vercel&logoColor=00F5FF&labelColor=0B0F1E" alt="Live Preview" />
     </a>
     <a href="https://github.com/Thimothy25/Portofolio">
-      <img src="https://img.shields.io/badge/🔗_View_Repository-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="View Repository" />
+      <img src="https://img.shields.io/badge/SOURCE_CODE-REPOSITORY-7C3AED?style=for-the-badge&logo=github&logoColor=A855F7&labelColor=0B0F1E" alt="View Repository" />
     </a>
   </p>
 </div>
@@ -171,43 +129,35 @@ Hi, I'm **Thimothy Reymar**! A Computer Science student at **Universitas Klabat*
 <img src="./assets/divider.svg" width="100%" alt="Neon Divider" />
 <br/>
 
-<!-- 8. GitHub Trophies & Stats -->
+<!-- 8. SECTION 04: GITHUB TELEMETRY (COLOR-MATCHED TO #0B0F1E CYBER THEME) -->
 <div align="center">
-  <h2>🏆 GitHub Trophies</h2>
-  <a href="https://github.com/Thimothy25">
-    <img src="https://github-profile-trophy.vercel.app/?username=Thimothy25&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub Trophies" />
-  </a>
+  <img src="./assets/section-stats.svg" width="100%" alt="04 // GitHub Telemetry" />
+  <br/><br/>
+
+  <!-- Profile Details -->
+  <p>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Thimothy25&theme=tokyonight" width="96%" alt="Profile Details" />
+  </p>
+
+  <!-- Grid 2x2 Summary Cards -->
+  <p>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Thimothy25&theme=tokyonight" width="48%" alt="GitHub Stats" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Thimothy25&theme=tokyonight" width="48%" alt="Repos per Language" />
+  </p>
+  <p>
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Thimothy25&theme=tokyonight" width="48%" alt="Most Commit Language" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Thimothy25&theme=tokyonight&utcOffset=8" width="48%" alt="Productive Time" />
+  </p>
+
+  <!-- Custom Cyber-Neon GitHub Streak (Exact #0B0F1E + #00F5FF + #A855F7 Match) -->
+  <p>
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=Thimothy25&background=0B0F1E&border=38BDF8&stroke=1E293B&ring=00F5FF&fire=A855F7&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00F5FF&sideLabels=38BDF8&dates=94A3B8&border_radius=12" width="62%" alt="GitHub Streak" />
+  </p>
 </div>
 
 <br/>
 
-<div align="center">
-  <h2>📊 My GitHub Journey</h2>
-</div>
-
-<table width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Thimothy25&show_icons=true&theme=tokyonight&count_private=true&hide_border=true&include_all_commits=true" height="175" alt="GitHub Stats">
-      <br/>
-      <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Thimothy25&layout=compact&theme=tokyonight&langs_count=8&hide_border=true" height="175" alt="Top Languages">
-    </td>
-    <td align="center" width="50%">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Thimothy25&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak">
-      <br/>
-      <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Thimothy25&theme=tokyonight" height="175" alt="Profile Details">
-    </td>
-  </tr>
-</table>
-
-<!-- Activity Graph -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Thimothy25&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph" />
-</div>
-
-<br/>
-
-<!-- 9. Contribution Snake Animation -->
+<!-- 9. CONTRIBUTION SNAKE ANIMATION -->
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Thimothy25/Thimothy25/output/github-contribution-grid-snake-dark.svg" />
@@ -218,14 +168,7 @@ Hi, I'm **Thimothy Reymar**! A Computer Science student at **Universitas Klabat*
 
 <br/>
 
-<!-- 10. Random Dev Quote -->
+<!-- 10. ANIMATED CYBER-NEON FOOTER -->
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
-</div>
-
-<br/>
-
-<!-- 11. Animated Cyber Footer -->
-<div align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Thimothy Reymar Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Thimothy Reymar Cyber Footer" />
 </div>

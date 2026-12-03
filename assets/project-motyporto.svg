@@ -1,0 +1,44 @@
+<svg fill="none" viewBox="0 0 900 175" width="900" height="175" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060814" />
+      <stop offset="50%" stop-color="#0B0F1E" />
+      <stop offset="100%" stop-color="#13182E" />
+    </linearGradient>
+    <linearGradient id="ptitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" />
+      <stop offset="50%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#A855F7" />
+    </linearGradient>
+    <filter id="pg"><feGaussianBlur stdDeviation="2.5" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
+  </defs>
+  <style>
+    .pill { font-family: 'Consolas', monospace; font-size: 11.5px; font-weight: 700; letter-spacing: 1.5px; }
+    .title { font-family: 'Segoe UI', Roboto, sans-serif; font-size: 24px; font-weight: 800; fill: url(#ptitle); letter-spacing: 1.5px; }
+    .desc { font-family: 'Segoe UI', Roboto, sans-serif; font-size: 14.5px; fill: #CBD5E1; }
+    .bl { animation: b 1.4s ease-in-out infinite; }
+    @keyframes b { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+  </style>
+
+  <rect x="2" y="2" width="896" height="171" rx="14" fill="url(#pbg)" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.5" />
+
+  
+  <rect x="315" y="16" width="270" height="24" rx="12" fill="#13182E" stroke="#00F5FF" stroke-opacity="0.45" />
+  <circle class="bl" cx="334" cy="28" r="3.5" fill="#22C55E" filter="url(#pg)" />
+  <text x="458" y="32" text-anchor="middle" class="pill" fill="#00F5FF">DEPLOYED // WEB PORTFOLIO</text>
+
+  
+  <text x="450" y="76" text-anchor="middle" class="title" filter="url(#pg)">MOTYPORTO — PERSONAL PORTFOLIO</text>
+  <text x="450" y="106" text-anchor="middle" class="desc">My personal portfolio showcasing my journey, projects, and technical skills</text>
+  <text x="450" y="126" text-anchor="middle" class="desc">as a Computer Science student at Universitas Klabat.</text>
+
+  
+  <rect x="242" y="140" width="110" height="22" rx="6" fill="#161C36" stroke="#00F5FF" stroke-opacity="0.5" />
+  <text x="297" y="155" text-anchor="middle" class="pill" fill="#00F5FF">REACT</text>
+
+  <rect x="366" y="140" width="174" height="22" rx="6" fill="#161C36" stroke="#A855F7" stroke-opacity="0.5" />
+  <text x="453" y="155" text-anchor="middle" class="pill" fill="#A855F7">REACT-BOOTSTRAP</text>
+
+  <rect x="554" y="140" width="126" height="22" rx="6" fill="#161C36" stroke="#38BDF8" stroke-opacity="0.5" />
+  <text x="617" y="155" text-anchor="middle" class="pill" fill="#38BDF8">ANIMATE.CSS</text>
+</svg>

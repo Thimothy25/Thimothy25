@@ -1,0 +1,97 @@
+<svg fill="none" viewBox="0 0 520 370" width="520" height="370" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F1E" />
+      <stop offset="100%" stop-color="#13182E" />
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5FF" />
+      <stop offset="100%" stop-color="#3B82F6" />
+    </linearGradient>
+    <linearGradient id="barPurple" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+    <filter id="hglow">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: 'Consolas', 'Courier New', monospace; font-size: 13px; }
+    .label { font-family: 'Segoe UI', sans-serif; font-size: 12.5px; font-weight: 600; fill: #CBD5E1; }
+    .pct { font-family: 'Consolas', monospace; font-size: 12px; fill: #00F5FF; }
+    .spin { transform-origin: 445px 96px; animation: rotate 6s linear infinite; }
+    .spinRev { transform-origin: 445px 96px; animation: rotate 9s linear infinite reverse; }
+    .blink { animation: blinkAnim 1s step-end infinite; }
+    .pulseBar1 { animation: barPulse 2.8s ease-in-out infinite alternate; }
+    .pulseBar2 { animation: barPulse 3.2s ease-in-out infinite alternate 0.4s; }
+    .pulseBar3 { animation: barPulse 2.5s ease-in-out infinite alternate 0.8s; }
+    .pulseBar4 { animation: barPulse 3.6s ease-in-out infinite alternate 0.2s; }
+
+    @keyframes rotate {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+    @keyframes blinkAnim {
+      50% { opacity: 0; }
+    }
+    @keyframes barPulse {
+      0% { opacity: 0.72; }
+      100% { opacity: 1; }
+    }
+  </style>
+
+  
+  <rect x="2" y="2" width="516" height="366" rx="14" fill="url(#cardBg)" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.5" />
+
+  
+  <path d="M2,16 Q2,2 16,2 L504,2 Q518,2 518,16 L518,36 L2,36 Z" fill="#161C36" />
+  <circle cx="22" cy="19" r="5.5" fill="#EF4444" />
+  <circle cx="40" cy="19" r="5.5" fill="#F59E0B" />
+  <circle cx="58" cy="19" r="5.5" fill="#22C55E" />
+  <text x="260" y="23" text-anchor="middle" class="mono" fill="#94A3B8">thimothy@unklab: ~/dev-hud</text>
+
+  
+  <circle cx="445" cy="96" r="36" stroke="#1E293B" stroke-width="2" />
+  <circle class="spin" cx="445" cy="96" r="36" stroke="#00F5FF" stroke-width="2.5" stroke-dasharray="45 30 15 30" filter="url(#hglow)" />
+  <circle class="spinRev" cx="445" cy="96" r="24" stroke="#A855F7" stroke-width="2" stroke-dasharray="25 20" />
+  <circle class="blink" cx="445" cy="96" r="6" fill="#00F5FF" filter="url(#hglow)" />
+
+  
+  <text x="24" y="66" class="mono" fill="#38BDF8">$ whoami</text>
+  <text x="24" y="88" class="mono" fill="#F8FAFC">&gt; Thimothy Reymar (CS Student)</text>
+  <text x="24" y="110" class="mono" fill="#38BDF8">$ status --live</text>
+  <text x="24" y="132" class="mono" fill="#22C55E">&gt; ACTIVE // Open for Collaboration</text>
+
+  <line x1="24" y1="154" x2="496" y2="154" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <text x="24" y="180" class="label">Full Stack Web Development</text>
+  <text x="496" y="180" text-anchor="end" class="pct">REACT / NODE / TS</text>
+  <rect x="24" y="190" width="472" height="9" rx="4.5" fill="#1E293B" />
+  <rect class="pulseBar1" x="24" y="190" width="420" height="9" rx="4.5" fill="url(#barCyan)" filter="url(#hglow)" />
+
+  <text x="24" y="224" class="label">Mobile App Development</text>
+  <text x="496" y="224" text-anchor="end" class="pct">REACT NATIVE / FIREBASE</text>
+  <rect x="24" y="234" width="472" height="9" rx="4.5" fill="#1E293B" />
+  <rect class="pulseBar2" x="24" y="234" width="390" height="9" rx="4.5" fill="url(#barPurple)" filter="url(#hglow)" />
+
+  <text x="24" y="268" class="label">IoT &amp; Robotics Hardware</text>
+  <text x="496" y="268" text-anchor="end" class="pct">ARDUINO / FRITZING / C++</text>
+  <rect x="24" y="278" width="472" height="9" rx="4.5" fill="#1E293B" />
+  <rect class="pulseBar3" x="24" y="278" width="410" height="9" rx="4.5" fill="url(#barCyan)" filter="url(#hglow)" />
+
+  <text x="24" y="312" class="label">Game &amp; 3D Exploration</text>
+  <text x="496" y="312" text-anchor="end" class="pct">UNITY / BLENDER</text>
+  <rect x="24" y="322" width="472" height="9" rx="4.5" fill="#1E293B" />
+  <rect class="pulseBar4" x="24" y="322" width="330" height="9" rx="4.5" fill="url(#barPurple)" filter="url(#hglow)" />
+
+  
+  <text x="24" y="354" class="mono" fill="#94A3B8">&gt; Ready to build innovative solutions</text>
+  <rect class="blink" x="322" y="342" width="8" height="14" fill="#00F5FF" />
+</svg>
